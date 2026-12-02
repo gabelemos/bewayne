@@ -1,0 +1,9 @@
+.env
+*.key
+credentials.json
+token.json
+__pycache__/
+.venv/
+node_modules/
+data/
+*.db

@@ -1,0 +1,5 @@
+# Configurações do usuário. Editável manualmente ou pelo Alfred (com seu pedido).
+nome: "Lemos"
+tratamento: "Patrão"
+idioma: "pt-BR"
+fuso_horario: "America/Recife"
